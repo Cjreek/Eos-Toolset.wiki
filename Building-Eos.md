@@ -1,5 +1,10 @@
 You can use Rider to edit Eos currently: https://www.jetbrains.com/rider/download/
 
+A sample workspace.xml for the .ideas folder is here: 
+[workspace.xml](https://github.com/user-attachments/files/34341804/workspace.xml)
+
+This allows publishing contained builds (no separate DLLs).
+
 Builds are done for Linux and Windows. You can publish a build for either using the IDE options, and will write the binaries to eos-toolset/eos-edit/bin/Release/net8.0/linux-x64/publish/
 
 eos-export has the same way to publish builds.
